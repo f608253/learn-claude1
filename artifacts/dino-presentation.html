@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dinosaurs Presentation</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: "Helvetica Neue", Arial, sans-serif; line-height:1.6; }
+  .slide {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    color: #fff;
+    text-align: center;
+  }
+  .slide:nth-child(1) { background: #2E5D3F; }
+  .slide:nth-child(2) { background: #A3C5A0; color: #1a1a1a; }
+  .slide:nth-child(3) { background: #D9B44A; color: #1a1a1a; }
+  .slide:nth-child(4) { background: #8C5A44; color: #fff; }
+  h2 { margin: 0 0 1rem; font-size: 2.5rem; }
+  ul { list-style-type: disc; margin: 1rem 0 0; padding-left: 2rem; color: inherit; }
+  .highlight { color: #fff; font-weight: bold; }
+  @media (prefers-color-scheme: dark) {
+    .slide:nth-child(2), .slide:nth-child(3) { background: #7A9A8F; }
+  }
+</style>
+</head>
+<body>
+  <section class="slide">
+    <h2>Dinosaurs: Giants of the Prehistoric</h2>
+    <p class="highlight">A journey through the Mesozoic Era</p>
+  </section>
+  <section class="slide">
+    <h2>The Age of Dinosaurs</h2>
+    <ul>
+      <li>Lived ~230 million years ago</li>
+      <li>Thrived for 165 million years</li>
+      <li>Inhabited every continent</li>
+    </ul>
+  </section>
+  <section class="slide">
+    <h2>Notable Dinosaur Species</h2>
+    <ul>
+      <li><span class="highlight">Tyrannosaurus rex</span> - apex predator</li>
+      <li><span class="highlight">Triceratops</span> - horned herbivore</li>
+      <li><span class="highlight">Brachiosaurus</span> - long-necked giant</li>
+    </ul>
+  </section>
+  <section class="slide">
+    <h2>Extinction & Legacy</h2>
+    <ul>
+      <li>Extinction event ~66 million years ago</li>
+      <li>Impact of asteroid & volcanic activity</li>
+      <li>Living birds are modern dinosaurs</li>
+      <li>Inspiration in science & culture</li>
+    </ul>
+  </section>
+</body>
+</html>
