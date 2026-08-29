@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Database
+*.db
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Editor/IDE
+.DS_Store
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.sublime-*
+
+# OS files
+Thumbs.db
+ehthumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Claude Code settings (contain API keys and tokens)
+.claude/settings.local.json
+
+# Lock files (optional - some projects prefer to commit these)
+# package-lock.json
+# yarn.lock
+
+# Vite cache
+.vite/
+
+# Misc
+*.local
